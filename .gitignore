@@ -1,0 +1,22 @@
+# Môi trường ảo
+venv/
+.venv/
+env/
+
+# File cache & build
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec
+
+# File cấu hình & script cá nhân
+.env
+*.bat
+*.log
+
+# Thư mục của IDE / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
